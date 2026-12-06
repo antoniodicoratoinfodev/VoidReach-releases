@@ -4,7 +4,7 @@ Keep client details, meeting notes and follow-up tasks together on **Windows, ma
 
 [Download VoidReach 1.0.0](#download-voidreach-100) · [Explore the workspace](#inside-the-workspace) · [Commercial licensing](#commercial-licensing)
 
-![Desktop calendar showing a month of color-coded meetings and follow-ups](screenshots/desktop-calendar.png)
+![VoidReach in Dark theme showing priority follow-ups, the upcoming workload and the weekly agenda](screenshots/desktop-dashboard.png)
 
 ## Download VoidReach 1.0.0
 
@@ -18,17 +18,31 @@ Both desktop installers include Java. For signing details or to verify a downloa
 
 ## Inside the workspace
 
-**Before a meeting**, find the client’s contact card with workspace search. Custom fields let you keep details specific to your work alongside their contact information. Schedule the appointment in the calendar and set up recurring events for regular check-ins.
+### Prepare for a client review
 
-**During the meeting**, capture decisions and next steps in a Markdown note. Link it to a task so you can reopen the context when it is time to follow up.
+Start with the item that needs attention. In the dashboard above, **Northstar proposal review** appears alongside the week’s workload. In Contacts, find Northstar Studio’s design director and keep the agenda in view while you prepare for the meeting.
 
-![Desktop Markdown editor showing discovery notes and a short list of next steps](screenshots/desktop-note.png)
+![Desktop contact directory in Dark theme, with four sample clients and the agenda beside it](screenshots/desktop-contacts.png)
 
-**On the move**, use the Android task overview to see what is due today, or open a formatted note to review the next action before a call.
+### Make room in the week
 
-| Task overview on Android | Meeting note on Android |
+Open the weekly calendar, shown here in **Blue-gray**, to see where meetings overlap. Timed appointments sit on the hour grid, while the launch window stays in the all-day row.
+
+![Blue-gray weekly calendar with color-coded discovery, review and delivery appointments](screenshots/desktop-calendar.png)
+
+### Keep the decision with the task
+
+The Northstar discovery note records what the client approved and which deliverables need another pass. Its header shows the contact and the linked task. When it is time for the proposal review, the scope and next steps are already together.
+
+![Northstar discovery note in Dark theme showing the linked task, contact and Markdown deliverables table](screenshots/desktop-note.png)
+
+### Follow up from Android
+
+After a call, open the linked meeting note from the task. Here, **Call with Elena Rossi** links to **Meeting notes - Acme**, where the renewal decision and Friday follow-up are recorded.
+
+| Find the follow-up in Tasks | Read the linked meeting note |
 | --- | --- |
-| <img src="screenshots/android-tasks.png" width="300" alt="Task totals, items due today and task search on Android"> | <img src="screenshots/android-note.png" width="300" alt="Formatted meeting note with a renewal action and follow-up date on Android"> |
+| <img src="screenshots/android-tasks.png" width="330" alt="Android task list in Dark theme with a meeting note linked to the client call"> | <img src="screenshots/android-note.png" width="330" alt="Android Markdown preview of the Acme meeting note with the renewal action and Friday follow-up"> |
 
 ## Working across devices
 
