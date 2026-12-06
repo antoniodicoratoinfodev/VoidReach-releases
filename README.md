@@ -1,3 +1,5 @@
+<img src="assets/voidreach-icon.png" alt="VoidReach Luna app icon" width="112" height="112">
+
 # VoidReach CRM
 
 Keep client details, meeting notes and follow-up tasks together on **Windows, macOS and Android**. Plan your week at your desk, take notes during a client visit and sync the changes when your devices are back on the same local network.
