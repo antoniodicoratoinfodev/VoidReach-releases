@@ -15,14 +15,14 @@ VoidReach CRM è pensato per professionisti e piccoli team che vogliono seguire 
 
 | Piattaforma | Requisiti | Download |
 | --- | --- | --- |
-| Android | Android 8.0 o successivo | [Scarica APK](../../releases/download/v1.0.0/VoidReach-1.0.0-android.apk) |
-| Windows | Windows 11 a 64 bit (x64) | [Scarica MSI](../../releases/download/v1.0.0/VoidReach-1.0.0-windows-x64.msi) |
-| macOS | Mac con Apple Silicon (serie M) | [Scarica PKG](../../releases/download/v1.0.0/VoidReach-1.0.0-macos-arm64.pkg) |
+| Android | Android 8.0 o successivo | [Scarica APK](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/VoidReach-1.0.0-android.apk) |
+| Windows | Windows 11 a 64 bit (x64) | [Scarica MSI](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/VoidReach-1.0.0-windows-x64.msi) |
+| macOS | Mac con Apple Silicon (serie M) | [Scarica PKG](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/VoidReach-1.0.0-macos-arm64.pkg) |
 
 Apri il pacchetto sul dispositivo di destinazione e segui la procedura di installazione. I pacchetti desktop includono il runtime Java.
 
-[Note di rilascio](../../releases/tag/v1.0.0) · [Checksum SHA-256](../../releases/download/v1.0.0/SHA256SUMS.txt)
+[Note di rilascio](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/tag/v1.0.0) · [Checksum SHA-256](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/SHA256SUMS.txt)
 
 ## Licenze commerciali
 
-L’uso professionale o aziendale di VoidReach richiede una licenza commerciale. Per conoscere disponibilità e condizioni o richiedere un preventivo, [apri una discussione](../../discussions).
+L’uso professionale o aziendale di VoidReach richiede una licenza commerciale. Per conoscere disponibilità e condizioni o richiedere un preventivo, [apri una discussione](https://github.com/antoniodicoratoinfodev/VoidReach-releases/discussions).
