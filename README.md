@@ -4,21 +4,21 @@
 
 Keep client details, meeting notes and follow-up tasks together on **Windows, macOS and Android**. Plan your week at your desk, take notes during a client visit and sync the changes when your devices are back on the same local network.
 
-[Download VoidReach 1.0.0](#download-voidreach-100) · [Desktop](#inside-the-workspace) · [Android](#plan-the-day-on-android) · [Commercial licensing](#commercial-licensing)
+[Download VoidReach](#download-voidreach) · [Desktop](#inside-the-workspace) · [Android](#plan-the-day-on-android) · [Commercial licensing](#commercial-licensing)
 
 ![Today on desktop with the next appointment, deadlines, upcoming events and contacts to reconnect with](screenshots/desktop-today.png)
 
-*These screenshots preview the updated interface. The installers below are for version 1.0.0.*
-
-## Download VoidReach 1.0.0
+## Download VoidReach
 
 | Platform | Installer | Getting started |
 | --- | --- | --- |
-| Windows 11 · x64 | [Download MSI](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/VoidReach-1.0.0-windows-x64.msi) | Run the installer, then open VoidReach from the Start menu. |
-| macOS · Apple Silicon | [Download PKG](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/VoidReach-1.0.0-macos-arm64.pkg) | Open the package and follow the installer. Launch VoidReach from Applications. |
-| Android 8.0 or later | [Download APK](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/VoidReach-1.0.0-android.apk) | Open the APK on your device and follow the Android installation prompts. |
+| Windows 11 · x64 | [Download MSI · 1.1.0](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.1.0/VoidReach-1.1.0-windows-x64.msi) | Run the installer, then open VoidReach from the Start menu. |
+| macOS · Apple Silicon | [Download PKG · 1.1.0](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.1.0/VoidReach-1.1.0-macos-arm64.pkg) | Open the package and follow the installer. Launch VoidReach from Applications. |
+| Android 8.0 or later | [Download APK · 1.0.0](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/VoidReach-1.0.0-android.apk) | Open the APK on your device and follow the Android installation prompts. |
 
-Both desktop installers include Java. For signing details or to verify a download, see the [release notes](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/tag/v1.0.0) and [SHA-256 checksums](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/SHA256SUMS.txt).
+Both desktop installers include Java. See the [1.1.0 release notes](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/tag/v1.1.0) for signing details and installation information.
+
+Verify your download with the SHA-256 checksums for [Windows and macOS](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.1.0/SHA256SUMS.txt) or [Android](https://github.com/antoniodicoratoinfodev/VoidReach-releases/releases/download/v1.0.0/SHA256SUMS.txt).
 
 ## Inside the workspace
 
@@ -47,6 +47,8 @@ The Northstar discovery note records what the client approved and which delivera
 ![Northstar discovery note linked to Elena Rossi and one task, with a Markdown table of deliverables and next steps](screenshots/desktop-note.png)
 
 ### Plan the day on Android
+
+*The Android screenshots preview version 1.1.0. The signed APK above is version 1.0.0.*
 
 The Northstar review starts at 10:00, and **Send estimates** is due today. Switch from **Today** to the calendar’s **Day** view to find a free hour before the noon design handoff.
 
