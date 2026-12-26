@@ -4,9 +4,9 @@
 
 Keep client details, meeting notes and follow-up tasks together on **Windows, macOS and Android**. Plan your week at your desk, take notes during a client visit and sync the changes when your devices are back on the same local network.
 
-[Download VoidReach 1.0.0](#download-voidreach-100) · [Explore the workspace](#inside-the-workspace) · [Commercial licensing](#commercial-licensing)
+[Download VoidReach 1.0.0](#download-voidreach-100) · [Desktop](#inside-the-workspace) · [Android](#plan-the-day-on-android) · [Commercial licensing](#commercial-licensing)
 
-![Dark dashboard with Northstar proposal review, contact distribution, planned hours and the weekly agenda](screenshots/desktop-dashboard.png)
+![Today on desktop with the next appointment, deadlines, upcoming events and contacts to reconnect with](screenshots/desktop-today.png)
 
 *These screenshots preview the updated interface. The installers below are for version 1.0.0.*
 
@@ -24,7 +24,13 @@ Both desktop installers include Java. For signing details or to verify a downloa
 
 ### Prepare for a client review
 
-The dashboard flags **Northstar proposal review** for attention. In Contacts, Elena Rossi’s row shows Northstar Studio, the review time and the last interaction. The agenda stays open alongside the directory.
+**Today** opens with the next appointment. For the 10:00 review with Northstar Studio, you can open Elena Rossi’s profile or go straight to the appointment.
+
+The **Dashboard** shows which tasks need attention, how many hours are booked and what’s coming up this week.
+
+![Dark dashboard with Northstar proposal review, contact distribution, planned hours and the weekly agenda](screenshots/desktop-dashboard.png)
+
+In **Contacts**, Elena’s row shows the proposal review and the last interaction. Keep the agenda open alongside the directory to check the rest of the week.
 
 ![Dark contact directory showing Elena Rossi’s upcoming proposal review alongside the weekly agenda](screenshots/desktop-contacts.png)
 
@@ -39,6 +45,14 @@ Open the weekly calendar, shown here in **Blue-gray**, to see where meetings ove
 The Northstar discovery note records what the client approved and which deliverables need another pass. Its header shows the contact and the linked task. When it is time for the proposal review, the scope and next steps are already together.
 
 ![Northstar discovery note linked to Elena Rossi and one task, with a Markdown table of deliverables and next steps](screenshots/desktop-note.png)
+
+### Plan the day on Android
+
+The Northstar review starts at 10:00, and **Send estimates** is due today. Switch from **Today** to the calendar’s **Day** view to find a free hour before the noon design handoff.
+
+| Check the next appointment | See the day’s schedule |
+| --- | --- |
+| <img src="screenshots/android-today.png" width="330" alt="Today on Android with the Northstar review at 10:00 and a deadline to send estimates"> | <img src="screenshots/android-calendar.png" width="330" alt="Android day calendar with the Northstar review from 10:00 to 11:00 and a design handoff at noon"> |
 
 ### Follow up from Android
 
